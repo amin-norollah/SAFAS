@@ -38,3 +38,7 @@ The project consists of two parts:
 
 1. Verilog code that requires software such as xilinx vivado for synthesis and simulation.
 2. c++ code that requires the c++ compiler or visual studio software for compiling c++ code that produces a sequence of real-time task characteristics To be able to test the hardware schedule.
+
+---
+
+Made by [Amin Norollah](https://norollah.com). More of my apps and free tools: [toyfox.app](https://toyfox.app/en/).
